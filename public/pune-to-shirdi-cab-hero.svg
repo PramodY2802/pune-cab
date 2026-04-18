@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Pune to Shirdi Cab Service Hero</title>
+  <desc id="desc">Highway and temple-inspired illustration for Pune to Shirdi cab travel.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="road" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)" />
+  <circle cx="980" cy="120" r="60" fill="#fbbf24" />
+  <rect y="430" width="1200" height="200" fill="url(#road)" />
+  <polygon points="430,630 770,630 675,430 525,430" fill="#374151" />
+  <line x1="600" y1="630" x2="600" y2="430" stroke="#facc15" stroke-width="10" stroke-dasharray="30 24" />
+  <rect x="120" y="220" width="320" height="180" rx="14" fill="#f8fafc" />
+  <rect x="180" y="160" width="200" height="80" rx="10" fill="#e2e8f0" />
+  <rect x="250" y="110" width="60" height="60" fill="#e2e8f0" />
+  <circle cx="600" cy="472" r="38" fill="#0b1220" />
+  <circle cx="880" cy="472" r="38" fill="#0b1220" />
+  <circle cx="600" cy="472" r="17" fill="#9ca3af" />
+  <circle cx="880" cy="472" r="17" fill="#9ca3af" />
+  <rect x="500" y="320" width="480" height="130" rx="24" fill="#e5e7eb" />
+  <rect x="540" y="348" width="180" height="52" rx="10" fill="#93c5fd" />
+  <rect x="735" y="348" width="210" height="52" rx="10" fill="#93c5fd" />
+  <text x="70" y="575" fill="#e5e7eb" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Pune to Shirdi Cab Service</text>
+</svg>
